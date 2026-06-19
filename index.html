@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>熊猫体育 · 站点介绍与使用说明</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fafaf9;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e1e1e;
+            line-height: 1.7;
+            padding: 2.5rem 1.2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 720px;
+            width: 100%;
+        }
+
+        /* 极简 hero 区域 */
+        .hero {
+            margin-bottom: 3.5rem;
+            padding-top: 0.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #111;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
+
+        .hero .sub {
+            font-size: 1.05rem;
+            color: #5f5f5f;
+            border-left: 3px solid #d4a373;
+            padding-left: 1rem;
+            font-weight: 350;
+        }
+
+        /* 内容卡片风格——极窄留白，无边框卡片 */
+        .section-card {
+            background: white;
+            padding: 2rem 2rem 1.8rem;
+            margin-bottom: 2.5rem;
+            border-radius: 24px;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02), 0 4px 12px rgba(0, 0, 0, 0.02);
+        }
+
+        .section-card h2 {
+            font-size: 1.4rem;
+            font-weight: 450;
+            margin-bottom: 1rem;
+            color: #2c2c2c;
+            letter-spacing: -0.01em;
+        }
+
+        .section-card p {
+            margin-bottom: 1.2rem;
+            color: #3a3a3a;
+            font-size: 1rem;
+        }
+
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 1.2rem 0 0.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem 1.8rem;
+        }
+
+        .feature-list li {
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            color: #2a2a2a;
+        }
+
+        .feature-list li::before {
+            content: "—";
+            display: inline-block;
+            color: #b08968;
+            font-weight: 300;
+            margin-right: 0.2rem;
+        }
+
+        .use-scenario {
+            background: #f6f3ef;
+            padding: 1.2rem 1.5rem;
+            border-radius: 18px;
+            margin: 1.2rem 0 0.3rem;
+        }
+
+        .use-scenario p {
+            margin-bottom: 0.5rem;
+            font-size: 0.95rem;
+        }
+
+        .faq-mini {
+            margin-top: 1.2rem;
+            border-top: 1px solid #e5e0da;
+            padding-top: 1.2rem;
+        }
+
+        .faq-mini dt {
+            font-weight: 480;
+            margin: 0.8rem 0 0.25rem;
+            color: #2d2d2d;
+            font-size: 1rem;
+        }
+
+        .faq-mini dd {
+            color: #4d4d4d;
+            font-size: 0.95rem;
+            margin-left: 0;
+            margin-bottom: 0.6rem;
+            line-height: 1.6;
+        }
+
+        .note-box {
+            background: #f3f0ec;
+            border-radius: 20px;
+            padding: 1.2rem 1.6rem;
+            margin-top: 1.6rem;
+            font-size: 0.95rem;
+            color: #3e3e3e;
+        }
+
+        .note-box strong {
+            font-weight: 500;
+            color: #1f1f1f;
+        }
+
+        a {
+            color: #7c5f42;
+            text-decoration: none;
+            border-bottom: 1px solid #dac5b2;
+            transition: border-color 0.2s, color 0.15s;
+        }
+
+        a:hover {
+            color: #4d3a28;
+            border-bottom-color: #7c5f42;
+        }
+
+        .footer-note {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #dedad4;
+            font-size: 0.85rem;
+            color: #7a7a7a;
+            text-align: center;
+        }
+
+        /* 响应式细致调整 */
+        @media (max-width: 600px) {
+            body {
+                padding: 1.6rem 1rem;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .section-card {
+                padding: 1.5rem 1.2rem;
+            }
+
+            .feature-list {
+                flex-direction: column;
+                gap: 0.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- hero 区域：温和介绍站点身份 -->
+    <div class="hero">
+        <h1>关于熊猫体育</h1>
+        <div class="sub">一个偏向信息聚合与内容导航的站点，适合对体育相关内容有浏览习惯的人。</div>
+    </div>
+
+    <!-- 摘要卡片：站点定位与简洁说明 -->
+    <div class="section-card">
+        <h2>站点摘要</h2>
+        <p>
+            <a href="https://cctv-panda.com">熊猫体育</a> 并非一个内容生产平台，而更像一个指向体育相关资源的索引页。站点本身不存储视频或直播流，它所提供的链接或分类引导，大多来自公开可访问的第三方来源。你可以把它理解为一个主题性的信息起点。
+        </p>
+        <p>
+            如果你对各类体育赛事、运动资讯或相关视频片段有快速查找的需求，<a href="https://cctv-panda.com">熊猫体育</a> 通过相对简洁的版式，尽量降低浏览时的认知负担。站点设计强调直接、轻量，没有过多装饰性元素。
+        </p>
+    </div>
+
+    <!-- 亮点与特点：用卡片 + 列表呈现 -->
+    <div class="section-card">
+        <h2>几个值得注意的特点</h2>
+        <ul class="feature-list">
+            <li>分类导航为主，减少信息过载</li>
+            <li>页面加载轻量，不依赖复杂脚本</li>
+            <li>无强制注册或弹窗干扰</li>
+            <li>链接指向多为公开内容，不涉及私密资源</li>
+            <li>适合作为日常浏览的辅助起点</li>
+        </ul>
+        <p style="margin-top: 1rem;">
+            这些特性并不意味着完美，但至少能让你在寻找相关内容时节省一点时间。你可以把它看作一个主题书签页，只不过用网页的形式整理了出来。
+        </p>
+    </div>
+
+    <!-- 使用建议 + 场景说明（融合在一起） -->
+    <div class="section-card">
+        <h2>使用建议与常见场景</h2>
+        <div class="use-scenario">
+            <p><strong>日常浏览</strong> — 打开浏览器后，或许可以先把 <a href="https://cctv-panda.com">熊猫体育</a> 放在书签栏。当你偶尔想看看最近有哪些体育类内容被整理出来，点一下即可，不必每次都从头搜索。</p>
+            <p><strong>赛前热身</strong> — 如果你对某类运动感兴趣但不确定从何看起，站内的分类索引能帮你快速定位到相关视频或文章聚合页。当然，最终内容的质量仍取决于原始来源。</p>
+            <p><strong>移动端顺手</strong> — 页面结构对手机友好，没有横向滚动或拥挤的按钮，通勤间隙刷一眼也负担不大。</p>
+        </div>
+        <p style="font-size: 0.95rem; color: #5a5a5a; margin-top: 0.6rem;">
+            需要留意的是：本站不提供任何形式的媒体文件或实时数据，也不应被视为官方渠道。所有外部链接的内容均由其各自平台负责。
+        </p>
+    </div>
+
+    <!-- FAQ 摘要 + 可信但克制的提示 -->
+    <div class="section-card">
+        <h2>常见疑问摘要</h2>
+        <dl class="faq-mini">
+            <dt>这个站是官方站点吗？</dt>
+            <dd>不是。<a href="https://cctv-panda.com">熊猫体育</a> 是一个个人或爱好者维护的类型索引站，与任何电视台、版权方或体育组织无直接隶属关系。</dd>
+
+            <dt>链接失效怎么办？</dt>
+            <dd>由于站内大部分链接指向第三方，偶尔会遇到目标页面变更或无法访问的情况。此时可以尝试刷新，或通过站内其他分类寻找替代资源。</dd>
+
+            <dt>我需要注册或付费吗？</dt>
+            <dd>浏览本站不需要任何账号，也不会产生费用。但某些外部链接对应的网站可能有自己的注册或付费要求，请自行判断。</dd>
+        </dl>
+
+        <div class="note-box">
+            <strong>一点说明：</strong> 本页面旨在介绍站点的定位与特点，不构成任何形式的担保或承诺。网络信息流动性强，建议结合自身需求合理使用。如果你发现内容有误或希望反馈建议，可通过页面底层渠道联系（如果站点设置了的话）。
+        </div>
+    </div>
+
+    <!-- 克制的结束语 + 再次出现链接（自然嵌入） -->
+    <div class="footer-note">
+        <p>
+            如果你依然对 <a href="https://cctv-panda.com">熊猫体育</a> 的定位感到模糊，不妨直接打开看一眼——它的结构比文字描述更直观。希望这个轻量索引能在你需要的时候提供一点便利。
+        </p>
+        <p style="margin-top: 0.8rem; opacity: 0.6;">
+            · 内容介绍仅代表当前理解 · 保持开放与审慎 ·
+        </p>
+    </div>
+
+</div>
+</body>
+</html>
